@@ -5,3 +5,6 @@ Update 1
 
 Update 2 
 Cin - 47482Gihdfkj
+
+Update 3 
+Soon.. to developed and announces soon in coming days ...
